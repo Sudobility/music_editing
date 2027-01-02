@@ -6,7 +6,7 @@
       "name": "@sudobility/music_editing",
       "devDependencies": {
         "@eslint/js": "~10.0.1",
-        "@sudobility/music_types": "^0.13.75",
+        "@sudobility/music_types": "^0.13.76",
         "@types/react": "~19.3.0",
         "@typescript-eslint/eslint-plugin": "~8.72.0",
         "@typescript-eslint/parser": "~8.72.0",
@@ -23,7 +23,7 @@
         "zustand": "~5.0.16",
       },
       "peerDependencies": {
-        "@sudobility/music_types": "^0.13.75",
+        "@sudobility/music_types": "^0.13.76",
         "@sudobility/types": "^1.11.3",
         "immer": "^11.1.18",
         "react": ">=18",
@@ -108,7 +108,7 @@
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
-    "@sudobility/music_types": ["@sudobility/music_types@0.13.75", "https://npm.pkg.github.com/download/@sudobility/music_types/0.13.75/0b4265425f8d6fc9cfed80dde80d47051ef8840c", { "peerDependencies": { "@sudobility/types": "^1.11.3", "immer": "^10.0.0 || ^11.0.0", "zod": "^4.0.0" } }, "sha512-xJhzb4UYfHskXpIKMD5ByKaOphvo6KZp1bs2980VGkLLadOh41fg4iugBBseOoKdKvjh1Zv3TkymeH5u2ex8xg=="],
+    "@sudobility/music_types": ["@sudobility/music_types@0.13.76", "https://npm.pkg.github.com/download/@sudobility/music_types/0.13.76/a7605bf1a9ca0996857faf3510eb1f8d520c6857", { "peerDependencies": { "@sudobility/types": "^1.11.3", "immer": "^10.0.0 || ^11.0.0", "zod": "^4.0.0" } }, "sha512-7hGjlzUKsNRbBlLrzRsbrobeoD9OBkFZlLkQgUbTq+9c8m4Nw9sHnph4OId6juFPQzSQyylxaWF4gqb9ZAdLTw=="],
 
     "@sudobility/types": ["@sudobility/types@1.11.2", "https://npm.pkg.github.com/download/@sudobility/types/1.11.2/d6d0b1809eaca31ef737646032cc431111b58a49", {}, "sha512-gg+bPtcOGNETDt9oNdjcn7R22EfFWmRxMOhj0ADwulBJ9tJ4NaMaXkrTtkWF+figSDZqmD9a9kodgOHseq8gsQ=="],
 
